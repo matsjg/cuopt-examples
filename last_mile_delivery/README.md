@@ -62,6 +62,26 @@ The benchmark notebook (`cvrptw_benchmark_gehring_homberger.ipynb`) demonstrates
 - **Performance Focus**: Emphasizes cuOpt's ability to quickly produce high-quality solutions
 - **GPU Acceleration**: Demonstrates the benefits of GPU-accelerated optimization for large problem instances
 
+### 4. Stockholm Mail Routes (CVRPTW)
+
+The Stockholm mail routes notebook (`cvrptw_mail_routes_stockholm.ipynb`) demonstrates a realistic mail delivery optimization scenario:
+
+- Optimizes routes for 1000 mail delivery stops across Stockholm metropolitan area
+- Integrates with OpenStreetMap data via OSRM (Open Source Routing Machine) for real road-based distances
+- Models realistic mail delivery operations with time windows, service times, and vehicle capacities
+- Provides detailed route analytics and visualizations
+- Exports optimized routes for use in delivery planning systems
+
+#### Key Features
+
+- **Real-World Geography**: 1000 delivery locations generated in Stockholm area with realistic coordinates
+- **OpenStreetMap Integration**: Demonstrates OSRM integration for road-based distance calculations
+- **Mail-Specific Constraints**: Models package capacity, delivery time windows (8 AM - 6 PM), and service times
+- **Comprehensive Analytics**: Route statistics, capacity utilization, time breakdowns per vehicle
+- **Geographic Visualization**: Shows route distribution across the city
+- **Production-Ready**: Includes CSV export functionality for integration with dispatch systems
+- **Scalable Approach**: Handles 1000 stops with fleet optimization
+
 ## How to Use
 
 1. Ensure you have the required dependencies installed, for google colab you might need to uncomment and install cuopt wheels based on your cuda version.
@@ -85,4 +105,6 @@ These examples are particularly useful for:
 - Retailers and logistics companies looking to optimize their last-mile delivery operations
 - Field service organizations scheduling technicians with different skills
 - Any business that needs to schedule visits to customer locations while respecting time windows and capacity constraints
-- Researchers and practitioners interested in benchmarking routing algorithms against standard problems 
+- Researchers and practitioners interested in benchmarking routing algorithms against standard problems
+- Postal services and courier companies optimizing mail and package delivery routes
+- Organizations wanting to integrate real-world map data (OpenStreetMap) into their routing solutions 
